@@ -4,11 +4,13 @@ Everything you'd want to know about a company, gathered from primary sources —
 
 ## What it does
 
-Produces one full report on a company: what it does, what it sells, who buys, where it operates, its history, who owns it, what's happened lately, how it actually makes money, what management says the strategy is, what the evidence says about durability, and what the risks are.
+Produces one full report on a company: what it does, what it sells, who buys, where it operates, its history, who owns it, who runs it, five years of financials, how it compares with its peers, what's happened lately, how it actually makes money, what management says the strategy is, what the evidence says about durability, and what the risks are.
+
+The findings that most change how the business reads come first, each set beside the fact that gives it meaning.
 
 The report is always complete, whether or not you already know the company. That's the point. If every report covers the same ground, then for a company you know well, the parts you didn't already know are exactly the parts you were missing — so the skill never asks what you already believe, it just produces the whole thing and lets the gaps show themselves.
 
-It reads the annual report **including the footnotes**, the latest interim report, the last two results calls, ownership filings, a year of material events, Glassdoor, and customer reviews. The footnotes are where the things nobody quotes live: customer concentration, litigation reserves and their movement, accounting-policy changes that make this year incomparable to last.
+It reads the annual report **including the footnotes**, the latest interim report, the last two results calls, ownership filings, peers' annual filings, a year of material events, Glassdoor, and customer reviews. The footnotes are where the things nobody quotes live: customer concentration, litigation reserves and their movement, accounting-policy changes that make this year incomparable to last.
 
 ## When it triggers
 
