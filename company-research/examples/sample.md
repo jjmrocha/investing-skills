@@ -1,310 +1,142 @@
-# Sample Report — Johnson & Johnson
+# Sample Report — QXO
 
-Abridged for illustration: a real report runs longer in each section. What it demonstrates is the *shape* — a neutral TL;DR, key findings that each set one fact against another, sourced lines only, no verdict anywhere, and gaps split by cause.
+A full report, produced with this skill and then corrected against its sources. It shows the *shape*: people and strategy first, two tables, each number inside a sentence that says what it shows, and other people's opinions with a name and a date.
 
-Note the pull date. A company report is only true as of the day it was assembled; this one is deliberately historical, and uses only documents public on that date.
+It is a snapshot of 30 December 2026. Do not reuse its facts.
 
 ---
 
-```markdown
-# Johnson & Johnson — Research Report
-**Pulled:** 2026-02-20 · **Primary sources:** FY2025 10-K (filed 11 Feb 2026), Q3 and Q4 2025 results calls, 2025 proxy statement, 8-Ks, latest annual filings of four peers
-*Point-in-time. Figures are as filed on the pull date. Dollar amounts are US dollars. Percentages and sums not printed in a filing are calculated from filed figures.*
+# QXO, Inc. (NYSE: QXO)
+*Researched 2026-12-30. Facts and other people's opinions, with sources. No recommendation.*
 
-## TL;DR
-- Healthcare group with two segments: prescription drugs (Innovative Medicine, $60.4B of sales) and
-  medical devices (MedTech, $33.8B).
-- FY2025 sales were $94.2B, up 6.0%. The US was 57% of sales.
-- Net earnings were $26.8B, against $14.1B in FY2024. A $7.0B talc reserve reversal raised FY2025,
-  and a $5.1B talc charge lowered FY2024.
-- Free cash flow was $19.7B, against $19.8B in FY2024.
-- Debt was $47.9B and cash and securities were $20.1B at year end.
-- The largest product, the cancer drug DARZALEX, was about 15% of sales.
-- Three wholesalers accounted for about 48% of gross revenue.
-- The company plans to separate its Orthopaedics business, which had $9.3B of sales.
-- No controlling shareholder. Vanguard, BlackRock and State Street each hold more than 5%.
-- Risks the company names include talc litigation, biosimilar competition, US drug pricing rules,
-  tariffs and the Orthopaedics separation.
+## In short
+QXO distributes roofing, insulation, lumber and other building materials to contractors across North America, and it installs insulation too. Brad Jacobs, who built United Rentals and XPO, founded it in 2024 and runs it. His plan is to buy distributors, repair how they price, purchase and deliver, and reach $50 billion of sales within a decade. Three acquisitions have taken annual sales to about $18 billion, and prices and delivery are improving. But the company is losing money, owes about $9 billion and has issued a great many shares. In November Jacobs announced that he will also run a second acquisition company. Investors disagree about whether QXO can turn its size into cash before debt, dilution and his divided time get in the way.
 
-## Key findings
+## The business
+A roofing contractor who wins a job needs shingles, underlayment and gutters delivered to the right house on the right morning. Few manufacturers will do that for a small customer. QXO buys from the manufacturers, holds stock in roughly 1,150 branches, delivers, and often gives the contractor credit. It keeps the difference between the two prices.
 
-**1. Most of the FY2025 rise in pre-tax earnings came from talc accounting.**
-- Pre-tax earnings rose by $15.9B, to $32.6B. The talc swing, from a $5.1B charge to a $7.0B
-  reversal, was $12.1B of that. Without either item, pre-tax earnings rose about 17%, from $21.8B
-  to $25.6B. The company's own adjusted earnings per share rose 8.1%.
-- *Source: FY2025 10-K, Other (income) expense and Note 17; Q4 2025 results release.*
+It has about 194,000 customers, and in 2025 none was worth more than 1% of sales. They choose a distributor mainly on whether the material is in stock, arrives on time and is billed correctly.
 
-**2. The talc reserve fell by about 70% while the number of plaintiffs rose by 18%.**
-- The reserve went from about $11.6B to about $3.4B during FY2025. Plaintiffs with pending talc
-  claims went from about 62,830 to about 74,360.
-- The larger reserve was built for a bankruptcy settlement that a court dismissed in March 2025.
-  The smaller one covers settlements already signed, defence and other costs. The auditor lists the
-  remaining unresolved claims as a critical audit matter.
-- *Source: FY2024 and FY2025 10-Ks, Legal proceedings; FY2025 auditor's report.*
+Two things lift profit. A larger buyer earns bigger rebates from manufacturers. And QXO's own brand, TRI-BUILT, earns a gross margin about 20 percentage points above the rest of its range, according to Jacobs.
 
-**3. The drug that now carries the most sales has US patents expiring in 2029.**
-- DARZALEX sales rose 23% to $14.4B, of which $8.3B was in the US. The two licensed patent families
-  behind it both expire there in 2029. The company also owns separate patent portfolios on the
-  product, for which the 10-K gives no expiry dates.
-- STELARA shows what loss of exclusivity did to the previous leader in immunology: sales fell 41%
-  in one year, from $10.4B to $6.1B.
-- *Source: FY2025 10-K, Patents, and sales by therapeutic area.*
+TopBuild, bought in July, changed the mix. Its crews fit insulation at about 22,000 job sites a day, so QXO now sells labour as well as materials. Insulation products and services were a third of sales last quarter.
 
-**4. Spending on deals, dividends and buybacks was well above free cash flow.**
-- FY2025 free cash flow was $19.7B. Acquisitions took $17.5B, dividends $12.4B and buybacks $6.0B.
-  Net debt rose from $12.1B to $27.8B.
-- *Source: FY2025 10-K, statements of cash flows, and Liquidity and capital resources.*
+Growth currently comes from acquisitions. Reported sales rose 79% in the third quarter. If QXO had owned the same businesses in both years, the rise would have been about 3%. Sales of roofing products, the original business, fell 4% even though prices rose. Management says trade has since improved, with daily sales up about 5% in October.
 
-**5. MedTech is 36% of sales but 16% of segment earnings.**
-- Its pre-tax margin was 12.2%, against 36.9% for Innovative Medicine. In FY2023 it was 15.4%.
-- Management says that without Orthopaedics, MedTech's growth and operating margin would each have
-  been at least 0.75 percentage points higher in the first nine months of 2025.
-- *Source: FY2025 10-K, Note 17; Q3 2025 call, prepared remarks.*
+*Sources: [Q3 2026 quarterly report](https://www.sec.gov/Archives/edgar/data/1236275/000162828026073568/qxo-20260930.htm), 13 Nov 2026; [2025 annual report](https://www.sec.gov/Archives/edgar/data/1236275/000162828026012601/qxo-20251231.htm); [investor call](https://www.sec.gov/Archives/edgar/data/1236275/000095014226002986/eh260853599_ex9901.htm), 9 Nov 2026.*
 
-## What the company does
-- **Legal name / listing:** Johnson & Johnson (NYSE: JNJ)
-- **Headquarters:** New Brunswick, New Jersey
-- **Incorporated:** New Jersey, 1887
-- **Employees:** about 140,800, or 138,200 full-time equivalents
-- **Sector:** pharmaceuticals and medical devices
+## The founder and chief executive
+Jacobs is 69 and has been a chief executive since 1979, when he co-founded an oil brokerage. In 1989 he started United Waste Systems, which bought small rubbish collectors with overlapping rural routes. It was sold in 1997 for a reported $2.5 billion.
 
-Innovative Medicine develops and sells prescription drugs, mainly for cancer, immune diseases and
-mental health. MedTech sells surgical, orthopaedic, heart and vision devices.
-*Source: FY2025 10-K, Business.*
+He founded United Rentals weeks later and made it the world's largest equipment rental company through more than 200 acquisitions. Trouble followed. The company wrote down the value of acquired businesses in 2002, 2003 and 2004, by $684 million in total. In 2008 it paid $14 million to settle regulators' charges of fraudulent transactions between late 2000 and 2002, without admitting or denying them. The regulator attributed them to the then finance chief and the chief acquisitions officer. Its announcement does not mention Jacobs, who was chief executive throughout that period. He gave up that job in 2003 and left as chairman in 2007.
 
-## Products and services
-| Line | What it is | FY2025 sales |
-|---|---|---|
-| **Innovative Medicine** | Prescription drugs | $60.4B, +6.0% |
-| Oncology | DARZALEX, ERLEADA, IMBRUVICA, CARVYKTI | $25.4B, +22.1% |
-| Immunology | STELARA, TREMFYA, SIMPONI, REMICADE | $15.7B, −11.8% |
-| Neuroscience | INVEGA family, SPRAVATO, CAPLYTA | $7.8B, +10.1% |
-| Other drugs | Pulmonary hypertension, infectious disease, cardiovascular | $11.5B, +1.9% |
-| **MedTech** | Medical devices | $33.8B, +6.1% |
-| Surgery | Sutures, staplers, biosurgery | $10.1B, +3.0% |
-| Orthopaedics | Hips, knees, trauma, spine | $9.3B, +1.1% |
-| Cardiovascular | Electrophysiology, Abiomed, Shockwave | $8.9B, +15.8% |
-| Vision | Contact lenses, surgical lenses | $5.5B, +6.3% |
+In 2011 he put about $150 million into a small freight company and renamed it XPO. It made 17 acquisitions in four years. In December 2018 the short seller Spruce Point attacked its accounts, and the shares fell 26% in a day. XPO called the report "intentionally misleading". By January 2020 the shares had risen more than tenfold since his investment, by his account. XPO was later split into three listed companies.
 
-*Source: FY2025 10-K, sales by therapeutic area and franchise.*
+QXO began as SilverSun, a small software reseller. In June 2024 his family firm put in $900 million, took control and changed its purpose. He had studied 55 industries, and he chose building products because the market is large, fragmented and behind on technology. He says he is building "a strong, durable, iconic company that's going to be around for decades".
 
-## Customers
-Wholesalers, hospitals, retailers and healthcare professionals. The FY2025 10-K states that the
-company "utilized three wholesalers distributing products for both segments that represented
-approximately 21.8%, 15.5% and 11.1% of the total gross revenues." The FY2024 figures were 20.5%,
-15.6% and 12.3%. The combined share was about 48% in both years.
+He told investors in November that he owns "about a quarter of the company". That counts shares he could obtain by using his warrants, which are rights to buy stock at fixed prices from $4.57. Without them, I calculate his vote at about 14%. His firm can also nominate a share of the board. He has made no open-market sales this year.
 
-## Geography
-| FY2025 sales | US | International |
-|---|---|---|
-| Innovative Medicine | $36.3B, +7.0% | $24.1B, +4.6% |
-| MedTech | $17.4B, +6.6% | $16.4B, +5.5% |
-| Total | $53.8B, +6.9% | $40.4B, +5.0% |
+His salary was $750,000 in 2025, with no new share award. The large award came in 2024 and was valued at $188 million. Half of its performance shares will be judged in 2028 on returns measured from his original $4.57 entry price, not from what later shareholders paid. The first portion paid out at the maximum in January, with the stock at $25.52. It was $10.75 on 29 December.
 
-*Source: FY2025 10-K, Note 17.*
+**The second company.** Last December, on leaving the XPO and GXO boards, Jacobs said he could "dedicate even more energy to QXO and Jacobs Private Equity". On 9 November he announced that he will also be chairman and chief executive of JXO, a new acquisition company whose industry is not yet chosen. It has arranged about $2.5 billion, including $900 million from him, subject to a shareholder vote. JXO's filing shows that his family firm's bankers first approached the listed shell in December 2025. An introductory meeting took place on 15 January, the day QXO agreed to sell new shares at $23.80. No formal proposal followed until September. I found no mention of the project in QXO's annual report, proxy statement, July investor document or second-quarter report. Jacobs says he works "pretty much seven days a week" and remains "100% fully committed to QXO".
 
-## Financial record
-$ millions, except per share. FY2025 ended on 28 December 2025, so there is no year to date to show.
+The people around him are changing. Ken West, from Honeywell, became president in September and runs daily operations. Dev Ahuja, from the aluminium company Novelis, becomes finance chief in January, when Ihsan Essaid moves to vice chairman. The chief accounting officer resigned in March, and the post is still filled by an interim.
 
-| | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 |
+*Sources: [2026 proxy statement](https://www.sec.gov/Archives/edgar/data/1236275/000110465926033501/tm267778-6_def14a.htm); [JXO proxy filing](https://www.sec.gov/Archives/edgar/data/352955/000110465926140720/tm2630458-2_prer14a.htm), 28 Dec 2026; [SEC on United Rentals](https://www.sec.gov/news/press/2008/2008-190.htm), 2008; [United Rentals 2004 annual report](https://www.sec.gov/Archives/edgar/data/1047166/000119312506070435/d10k.htm); [FreightWaves on Spruce Point](https://www.freightwaves.com/news/trucking-investment-firm-issues-negative-report-on-xpo), 2018; [Supply Chain Dive on XPO](https://www.supplychaindive.com/news/XPO-GXO-Logistics-Bradley-Jacobs-spinoff-LTL/604296); [Wikipedia](https://en.wikipedia.org/wiki/Brad_Jacobs_(businessman)) for early career; [Yahoo](https://finance.yahoo.com/news/jacobs-stepping-down-xpo-gxo-140745218.html), 15 Dec 2025; 9 November call; [share price](https://www.fool.com/investing/2026/11/09/why-did-qxo-stock-soar-monday/).*
+
+## The strategy
+Jacobs wants to repeat what he did in waste, rental and freight. He buys companies in a scattered industry, runs them as one, and uses the size to buy better and serve faster. "We make money on, yes, buying companies at a lower multiple than we raise capital at," he said in April. "And then integrating them, optimizing them, improving them."
+
+The target is $4 billion of adjusted EBITDA by 2030 from businesses already owned. Adjusted EBITDA is profit before interest, tax, depreciation and costs the company considers unusual. QXO puts today's figure at about $1.75 billion.
+
+**Bet one: buy scale quickly.** QXO bought Beacon, a roofing distributor, for about $11 billion in 2025. In 2026 it added Kodiak, which sells lumber and doors, for $2.2 billion, and TopBuild for about $17 billion including debt. QXO says it is now first in insulation and waterproofing and second in roofing. The cost was $6 billion of new debt this year, $3 billion of preferred stock and hundreds of millions of new shares.
+
+**Bet two: repair Beacon.** Management's plan needs Beacon's profit to rise from about $800 million to $2 billion, which is more than half of the total improvement. Jacobs said in 2025 that undisciplined discounting and other inefficiencies were costing Beacon about $200 million. QXO has removed management layers, centralised purchasing and tied sales pay to more profitable products. There are early signs of progress. Roofing and waterproofing prices went from 1.1% below the previous year in April to 4.1% above it in September.
+
+**Bet three: sell more to the same customer.** A builder who buys trusses from QXO could also buy insulation, roofing and doors. Almost no customer does so today, and the evidence so far is a pilot in Tampa. XPO made a similar promise. FreightWaves, reviewing that company's break-up in 2022, wrote that "the cross-selling potential never materialized".
+
+**Bet four: one technology system.** QXO is replacing old software for stock, pricing and orders. In July it expected all three businesses to be done by the end of September 2027. In November it said the systems would support "the vast majority of revenue" by the end of 2027.
+
+Two earlier attempts failed. The French distributor Rexel rejected an offer in 2024. In 2025 Home Depot outbid QXO for GMS, a wallboard distributor, and QXO declined to raise its price.
+
+The words and the money do not always match. In July management said its near-term emphasis was integration and paying down debt with "substantial free cash flow". In the first nine months of 2026, operations and equipment spending together consumed about $256 million. In November the board authorised $500 million of share buybacks, which would compete with debt repayment for the same cash. QXO also needs someone else's permission: under the terms of the preferred stock led by Apollo, holders of a majority of it must approve buybacks of common shares. The quarterly report does not mention this, and I found no filing that says whether they have agreed.
+
+*Sources: [investor Q&A](https://www.sec.gov/Archives/edgar/data/1236275/000110465926082040/tm2620075d1_ex99-1.htm), 9 July 2026; [Odd Lots transcript](https://www.sec.gov/Archives/edgar/data/1236275/000110465926046148/tm2612209d5_425.htm), 21 April 2026; [Q3 results](https://www.sec.gov/Archives/edgar/data/1236275/000162828026073410/qxoq3-26earningsrelease.htm), 12 Nov 2026; 9 November call; [Roofing Contractor](https://www.roofingcontractor.com/articles/101320-how-qxo-is-using-ai-to-streamline-distribution), 17 Sept 2025; [FreightWaves](https://www.freightwaves.com/?p=407099), 9 March 2022; [preferred stock terms](https://www.sec.gov/Archives/edgar/data/1236275/000095014226000982/eh260759426_ex0301.htm), section 6.2, 1 April 2026; search excerpts on [Rexel](https://hbsdealer.com/qxos-bold-bid-rexel-rejected) and [GMS](https://www.ttnews.com/articles/qxo-wont-raise-offer-gms).*
+
+## The investors and what they say
+The largest outside holder by choice is Orbis, a fund manager that also backed Jacobs at XPO. It held about 9% in September, after trimming early in the year and buying more over the summer. Baillie Gifford, Spyglass and Patient Capital also added during 2026. Apollo led the $3 billion preferred stock, which pays 4.75% and converts at $23.25. Jared Kushner's firm, Affinity, held 4.6% in March; he left the board on 1 July, citing other commitments.
+
+Others left. MFN Partners cut its holding from 30 million shares to 23 million early in 2026. Hood River held 8 million in March and none by September. I found no public explanation from either.
+
+**Those in favour.** Orbis analysts wrote in September 2024 that "it would be hard to come up with a better fit for the Brad Jacobs playbook". Spyglass, which bought in April, wrote on 17 July that QXO has "significant competitive advantages" from national scale and influence over suppliers. It conceded that the TopBuild deal raised concerns about "capital structure and integration risk", and it bought more as the price fell. Baillie Gifford argued in May that the share price implied QXO would reach only half its sales target, while warning of "high leverage" in the early years.
+
+**Those against.** I found no named fund that has published a case for selling or shorting QXO. The contrary facts come from filings and market data. QXO sold shares at $23.80 in January, and they now trade below $11. Holders of 91% of TopBuild's shares asked to be paid in cash, but that says little about QXO: the cash offer was $505 a share, and the QXO stock on offer was worth about $349 near closing. In early November short sellers, who profit when a price falls, had borrowed about 18% of the freely traded shares. Among analysts, RBC cut its estimate of the shares' value in October, citing slow residential roofing, but kept a favourable rating.
+
+**What they disagree about.** The first question is whether the repairs will show up as cash. Pricing has turned, but roofing sales and cash flow were negative through September. The second is whether Jacobs has the time. Tyler Grason of Patient Capital, a holder, asked him directly on the November call how he would balance the two companies. The shares nevertheless jumped that day, when strong early results were also released. They have since given back the gain.
+
+*Sources: [Spyglass Q2](https://spyglassfunds.com/wp-content/uploads/2026/07/Spyglass-Q2-2026-Investor-Letter.pdf) and [Q3](https://spyglassfunds.com/wp-content/uploads/2026/10/Spyglass-Q3-2026-Investor-Letter.pdf) letters; [Baillie Gifford](https://www.bailliegifford.com/insights/ic-article/2026-q2-ltgg-reflections-qxo-10063113/), 15 May 2026; [Barron's, republished](https://www.itiger.com/hant/news/2560123136), 20 Aug 2025, for Orbis; [TopBuild election results](https://www.sec.gov/Archives/edgar/data/1236275/000110465926079101/tm2618991d6_ex99-2.htm), 30 June 2026; [Ortex](https://ortex.news/articles/211182/qxo-up-27-pct-in-a-month-yet-short-sellers-hold-17-8-pct-of-the-float), 10 Nov 2026; [Motley Fool](https://www.fool.com/investing/2026/10/07/why-qxo-sank-today/), 7 Oct 2026; [FreightWaves](https://freightwaves.com/news/jacobs-playbook-will-target-new-industry-to-be-determined), 9 Nov 2026; [board change filing](https://www.sec.gov/Archives/edgar/data/1236275/000110465926079864/tm2618991d7_8k.htm), 1 July 2026; quarterly holdings filings (13F and 13G) to 30 Sept 2026.*
+
+## The competitors
+
+| Company | Where it meets QXO | Latest quarter sales (change) | Operating margin (year earlier) |
+|---|---|---|---|
+| QXO | — | $4.9bn (+79%) | 0.0% (0.9%) |
+| SRS, owned by Home Depot | Roofing, wallboard | $4.9bn (+25%) | 3.0% (4.2%) |
+| ABC Supply, family-owned | Roofing | About $20bn in 2025 | Not disclosed |
+| Builders FirstSource | Lumber, trusses | $3.9bn (-2%) | 2.6% (5.8%) |
+| Installed Building Products | Insulation fitting | $0.8bn (+4%) | 11.3% (13.7%) |
+
+Margins fell at every competitor that reports them, so weak building activity is not only QXO's problem. QXO's near-zero margin mostly reflects amortisation, the accounting charge that spreads the cost of acquired customer lists over time. Leave that charge out and both QXO and SRS earned about 6%. Installing insulation earns far more than distributing materials, which helps explain the interest in TopBuild. In roofing, QXO faces one rival backed by Home Depot and another that is larger and privately owned.
+
+*Sources: latest quarterly reports of [Home Depot](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm), [Builders FirstSource](https://www.sec.gov/Archives/edgar/data/1316835/000119312526437728/bldr-20260930.htm) and [Installed Building Products](https://www.sec.gov/Archives/edgar/data/1580905/000158090526000048/ibp-20260930.htm); [MDM](https://www.mdm.com/top_distributors/abc-supply-co/) for ABC, from a search excerpt.*
+
+## The numbers
+
+| $ million | Sales | Operating margin | Net income | Free cash flow | Net cash (debt) |
 |---|---|---|---|---|---|
-| Sales | 78,740 | 79,990 | 85,159 | 88,821 | 94,193 |
-| Gross margin | 70.3% | 69.3% | 68.8% | 69.1% | 67.9% |
-| Pre-tax earnings | 19,178 | 19,359 | 15,062 | 16,687 | 32,581 |
-| Pre-tax margin | 24.4% | 24.2% | 17.7% | 18.8% | 34.6% |
-| Net earnings, continuing | 17,801 | 16,370 | 13,326 | 14,066 | 26,804 |
-| Diluted EPS, continuing | 6.66 | 6.14 | 5.20 | 5.79 | 11.03 |
-| Operating cash flow | 23,410 | 21,194 | 22,791 | 24,266 | 24,530 |
-| Capital expenditure | 3,652 | 4,009 | 4,543 | 4,424 | 4,832 |
-| Free cash flow | 19,758 | 17,185 | 18,248 | 19,842 | 19,698 |
-| Total debt | 33,751 | 39,659 | 29,332 | 36,634 | 47,933 |
-| Cash and securities | 31,608 | 23,519 | 22,927 | 24,522 | 20,102 |
-| Diluted shares (M) | 2,674 | 2,664 | 2,560 | 2,429 | 2,429 |
-| Return on invested capital | | | 16.6% | 16.5% | 24.2% |
+| 2021 | 42 | -0.6% | -0.1 | 0.1 | 6 |
+| 2022 | 45 | -0.9% | -0.3 | 2 | 7 |
+| 2023 | 55 | -2.4% | -1 | 0.5 | 4 |
+| 2024 | 57 | -125% | 28 | 85 | 5,069 |
+| 2025 | 6,842 | -3.6% | -279 | 183 | (696) |
+| Jan–Sept 2026 | 9,871 | -3.0% | -405 | -256 | (8,450) |
 
-*Source: 10-Ks for FY2021 to FY2025.*
+The first three years describe the old software reseller and say nothing about today's company. 2024 misleads most: the profit was interest earned on money raised for acquisitions. 2025 includes only eight months of Beacon. With a full year of ownership in both periods, sales would have fallen about 3%, from $9.8 billion to $9.5 billion. The 2026 figures include TopBuild for only one quarter.
 
-J&J reports no operating income line, so the table uses pre-tax earnings. Return on invested capital
-adds back interest expense and applies the 21% US federal tax rate.
+*Sources: annual reports for 2022 to 2025; Q3 2026 quarterly report. Net debt excludes leases and preferred stock.*
 
-What makes years hard to compare:
-- **Consumer health:** sales and earnings for FY2021 and FY2022 are restated to exclude it. Cash flow,
-  debt and cash still include it until its separation in 2023, so return on capital starts in FY2023.
-- **Talc:** charges of $7.0B in FY2023 and $5.1B in FY2024, then the $7.0B reversal in FY2025. Without
-  them, return on invested capital would read 24.0%, 21.3% and 19.2%.
-- **FY2023 net earnings:** $35.2B including the consumer health separation, against $13.3B from
-  continuing operations.
+## What could go wrong
+**The debt meets a long slump.** Interest cost $163 million last quarter and preferred dividends another $66 million, against operating profit of $2 million after non-cash charges. No large repayment falls due before 2031, which gives QXO time.
 
-## History
-- **1887:** incorporated in New Jersey.
-- **October 2021 and April 2023:** a subsidiary filed for bankruptcy to resolve talc claims. Courts
-  dismissed both cases. A third attempt, by Red River Talc, was dismissed in March 2025.
-- **May 2023:** consumer health listed as Kenvue, at $22.00 a share for net proceeds of $4.2B.
-- **May 2024:** acquired Shockwave (heart devices).
-- **April 2025:** acquired Intra-Cellular Therapies for about $14.5B, adding CAPLYTA.
+**The chief executive's attention.** QXO names dependence on Jacobs as a risk in its own filings. He will soon run two acquisition companies.
 
-*Source: FY2025 10-K, notes on acquisitions, legal proceedings and Kenvue, and Liquidity and capital resources.*
+**More shares.** Common shares rose from 675 million to 1,040 million in nine months. Warrants, preferred stock and staff awards could add up to 635 million more, before any shares withheld to pay for them.
 
-## Ownership
-| Holder | Shares | Stake | Filing behind the figure |
-|---|---|---|---|
-| Vanguard | 229,372,559 | 9.5% | 13G/A, February 2024 |
-| BlackRock | 186,308,341 | 7.7% | 13G/A, January 2024 |
-| State Street | 132,996,283 | 5.5% | 13G, January 2024 |
+**Write-downs.** Goodwill and other intangible assets make up 73% of total assets. If the acquired businesses disappoint, their recorded value must be cut, as happened at United Rentals.
 
-*Source: 2025 proxy statement. Its holder data was already a year old when the proxy was published.*
+**A few powerful suppliers.** Three suppliers provided nearly 35% of purchases in 2025. The plan depends on winning better terms from suppliers like these.
 
-- **Directors and executives as a group:** less than 1%
-- **Control structure:** no controlling shareholder
+*Sources: Q3 2026 quarterly report; 2025 annual report.*
 
-## Management and governance
-| Name | Role | In role since | Before that | Shares owned, Feb 2025 |
-|---|---|---|---|---|
-| Joaquin Duato | Chairman and chief executive | CEO 2022, chairman 2023 | Vice chairman; joined J&J in 1989 | 407,765 |
-| Joseph Wolk | Chief financial officer | 2018 | Finance roles; joined J&J in 1998 | 84,948 |
-| Jennifer Taubert | Head of Innovative Medicine | 2018 | Company group chairman; joined in 2005 | 178,013 |
-| Tim Schmid | Head of MedTech | 2023 | Head of MedTech Asia Pacific; joined in 1993 | 17,748 |
-| John Reed | Head of drug research | 2023 | Sanofi and Roche | 15,542 |
+## Employees and customers
+Glassdoor showed about 3.7 out of 5 from some 50 reviews. Staff praised pay and pace, and complained of long hours, micromanagement and a worse culture since the Beacon takeover. That is a tiny sample for 28,000 people, and I saw it only in a search summary.
 
-*Source: FY2025 10-K, Executive officers; 2025 proxy statement. Share counts exclude options.*
+I found no independent customer survey. QXO reports fewer items out of stock and more accurate invoices, but those are its own measurements.
 
-- **Turnover:** the chief human resources officer, Peter Fasolo, retired in 2024. Directors
-  D. S. Davis (2024) and Darius Adamczyk (2025) left the board. The 8-Ks give personal reasons for both.
-- **Pay:** annual bonuses rest 70% on sales, adjusted earnings per share and free cash flow, and 30%
-  on strategic goals. For 2024 they paid 115.0% of target. Performance shares for 2022 to 2024 paid
-  63.6%: the earnings half beat its target, and the shareholder return half paid nothing because
-  J&J trailed its peer group by 11.1 percentage points a year.
-- **Board:** the 2025 proxy put forward 11 nominees, all independent except the chief executive. Average
-  tenure was about five and a half years. Mark McClellan, a director since 2013, had served longest.
-- **Related parties:** J&J paid JPMorganChase about $39.2M in FY2024 for banking services. Daniel
-  Pinto, the bank's president until July 2025, joined J&J's board that month and sits on its audit
-  committee. *(2025 proxy statement; 8-K, June 2025)*
-
-**Guidance against results**
-
-| Year | First guidance | Result |
-|---|---|---|
-| 2024 | Sales $87.8B to $88.6B; adjusted EPS $10.55 to $10.75 | Sales $88.8B; adjusted EPS $9.98 |
-| 2025 | Sales $89.2B to $90.0B; adjusted EPS $10.50 to $10.70 | Sales $94.2B; adjusted EPS $10.79 |
-| 2026 | Sales $100.0B to $101.0B; adjusted EPS $11.43 to $11.63 | |
-
-*Source: results releases of January 2024, 2025 and 2026. Sales guidance excluded the COVID-19 vaccine
-in 2024 and 2025. Acquired research charges lowered the 2024 EPS result by $0.67. The 2025 sales
-result includes $0.7B from CAPLYTA, bought after the guidance was given.*
-
-## Recent developments
-- **21 Jan 2026** — FY2025 results. Management discussed a court-appointed Special Master's report on
-  the plaintiffs' scientific experts in the federal talc cases. It excluded some opinions and allowed
-  others. J&J said it would appeal.
-- **Jan 2026** — agreement with the US administration on drug access and prices.
-- **14 Oct 2025** — plan announced to separate Orthopaedics within 18 to 24 months. In January 2026 the
-  chief financial officer said mid-2027.
-- **2 Apr 2025** — Intra-Cellular Therapies acquisition closed.
-- **Mar 2025** — third talc bankruptcy dismissed. J&J did not appeal and returned to trial courts.
-
-*Source: FY2025 10-K; Q3 and Q4 2025 calls.*
-
-## Business model and competitive position
-**How revenue is earned**
-
-| FY2025 | Pre-tax margin | R&D, share of sales | What it depends on |
-|---|---|---|---|
-| Innovative Medicine | 36.9% | 19.6% | Patent-protected drugs; sales fall when copies arrive |
-| MedTech | 12.2% | 8.4% | Hospital purchasing, new devices, tender prices in China |
-
-*Source: FY2025 10-K, Income before tax by segment, and Research and development.*
-
-**Industry.** US law now sets a ceiling price for selected drugs in the Medicare programme. The first
-list included XARELTO, STELARA and IMBRUVICA, with prices effective from 2026. Copies of biological
-drugs, known as biosimilars, can take sales quickly once patents lapse. *(FY2025 10-K, Regulation)*
-
-**Peers.** The 10-K names no competitors. These come from the peer group J&J uses for executive pay in
-its 2025 proxy, except Abbott, which is in the proxy's separate pay-comparison group.
-
-| Company | Fiscal year end | Sales | Growth | Gross margin | Pre-tax margin | R&D, share of sales |
-|---|---|---|---|---|---|---|
-| **Johnson & Johnson** | Dec 2025 | $94.2B | +6.0% | 67.9% | 34.6% (27.2% without the talc reversal) | 15.6% |
-| AbbVie | Dec 2025 | $61.2B | +8.6% | 70.2% | 10.8% | 14.9% |
-| Merck | Dec 2024 | $64.2B | +6.7% | 76.3% | 31.1% | 28.0% |
-| Medtronic | Apr 2025 | $33.5B | +3.6% | 65.3% | 16.8% | 8.1% |
-| Abbott | Dec 2025 | $44.3B | +5.7% | 56.4% | 19.1% | 6.6% |
-
-*Source: each company's latest 10-K on the pull date.*
-
-Limits of the comparison:
-- Merck had not yet filed its FY2025 10-K, so its row is a year older.
-- AbbVie's pre-tax margin is after a $6.5B charge for changes in the value of acquisition payments.
-- Medtronic and Abbott report cost of sales before amortization, which lifts their gross margins.
-  J&J's cost of sales includes $4.6B of it.
-
-**Evidence bearing on durability**
-- **Exclusivity:** US patents expire in 2029 for the licensed DARZALEX families and are projected to
-  expire in 2031 for the main TREMFYA family. Management expects generic competition for SIMPONI and
-  OPSUMIT to begin in 2026. *(FY2025 10-K, Patents; Q4 2025 call)*
-- **Replacement:** STELARA lost $4.3B of sales in FY2025. DARZALEX, TREMFYA and CARVYKTI together
-  added $5.1B.
-- **Shared economics:** J&J pays Genmab a royalty of 12% to 20% on DARZALEX, about $2.4B in FY2025.
-
-## Strategy
-Management names six priority areas: oncology, immunology, neuroscience, cardiovascular, surgery and
-vision. It expects growth in 2026 to be faster than in 2025. *(Q4 2025 call)*
-
-| Use of cash, FY2025 | Amount |
-|---|---|
-| Acquisitions, net of cash acquired | $17.5B |
-| Research and development (already deducted from cash flow) | $14.7B |
-| Dividends | $12.4B |
-| Buybacks | $6.0B |
-| Capital expenditure | $4.8B |
-
-**Where statements and figures differ.** On the Q4 2025 call the chief executive said J&J has "one of
-the cleanest stories in the entire healthcare sector". The 10-K of the following month reports about
-74,360 talc plaintiffs and says payments could exceed the amounts set aside.
-
-## Risks
-**Talc litigation.** See key finding 2. Ovarian cancer trials are being scheduled in state courts
-through 2026 and beyond. Asked on the Q4 2025 call whether the reserve would need to rise, management
-restated that it would fight each case and did not address the reserve. *(FY2025 10-K, Note 19)*
-
-**Loss of exclusivity.** STELARA's decline took 10.4 percentage points off Innovative Medicine's
-growth before currency effects. The 10-K expects further biosimilar launches. *(FY2025 10-K, MD&A)*
-
-**Customer concentration.** Three wholesalers, about 48% of gross revenue.
-
-**Tariffs.** Management expects a MedTech cost of about $500M in 2026, "significantly above" 2025.
-*(Q4 2025 call)*
-
-**Orthopaedics separation.** The 10-K says it may not be completed on the planned terms or timing.
-
-**Opioid litigation.** About $1.1B remains to be paid under settlements. *(FY2025 10-K, Liquidity)*
-
-## What employees say
-Glassdoor 4.1 out of 5 across 13,271 reviews. 80% would recommend the company to a friend, and the
-rating was stable over the prior twelve months. Recurring positives: pay, benefits, work-life balance
-and development. Recurring negatives: pace, burnout, and slow processes attributed to company size.
-
-## What customers say
-J&J sells mainly to wholesalers, hospitals and surgeons, so it has no general consumer review surface.
+*Sources: search excerpt of [Glassdoor](https://www.glassdoor.com/Reviews/QXO-Reviews-E10578789.htm); 9 November call.*
 
 ## What I could not establish
-**Not disclosed**
-- **How much the unresolved talc claims could cost** — the 10-K says the company is unable to
-  estimate a possible loss beyond the amounts it has set aside.
-- **Expiry dates of J&J's own DARZALEX patents** — the 10-K mentions the portfolios without dates.
-- **Profit of the Orthopaedics business** — the 10-K gives its sales only.
-- **The financial effect of the January 2026 pricing agreement** — management said guidance includes
-  it, but gave no figure.
-
-**Not reachable**
-- **Current institutional holdings** — the 2026 proxy statement had not been published by the pull date.
-```
+- **How Jacobs will divide his time.** Neither company's filings that I read set a minimum commitment.
+- **Profit by business.** QXO reports as one segment, so outsiders cannot check whether Beacon is on course for $2 billion.
+- **Why MFN and Hood River sold.** Holdings filings give no reasons.
+- **What contractors think.** Glassdoor and Indeed refused access, and I found no independent contractor evidence.
 
 ---
 
 **What this sample is doing:**
-- Each key finding sets one fact against another, and none says what the reader should conclude
-- The headline near-doubling of net earnings is qualified by the talc items in both years
-- J&J has no operating income line, so the table says so and uses pre-tax earnings instead of inventing one
-- The peer table explains what makes each comparison imperfect, including a peer whose newest filing was not out yet
-- Figures carry their fiscal period, and citations name the document and section, never a page
-- Every gap is either undisclosed or unreachable. Nothing is listed merely because nobody looked
+- The founder's career is told as a story, failures included, because the strategy is a repeat of that career
+- Each strategic bet is followed by what has happened so far, and the section ends where words and money disagree
+- The buyback is reported together with the approval it needs, which only the preferred stock terms reveal
+- Investors are quoted by name and date. Where nobody has published a case against, the report says so and gives facts instead of inventing critics
+- The TopBuild cash election is reported with its plain financial reason, so a trade is not passed off as an opinion
+- The first years of the numbers table describe a different business, and the paragraph below it says so

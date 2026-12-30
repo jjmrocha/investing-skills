@@ -42,6 +42,33 @@ Read the Q&A, not only the prepared remarks. What analysts press on repeatedly, 
 | EU/UK major-holdings notifications | Crossings of 3%/5% thresholds |
 | Company IR — shareholder structure page | Often the fastest route outside the US |
 
+Passive index funds dominate most registers. Look past them for active funds, founders, families, strategic holders and activists. 13F filings show positions quarter by quarter, so two of them show who bought and who sold.
+
+## Founder and chief executive
+
+| Source | What it gives |
+|---|---|
+| Listing prospectus (S-1 or local equivalent) | Founding story, founder letter, original stakes and voting structure |
+| Proxy statement or governance report | Career, age, start date, pay, current holding |
+| Annual shareholder letters | Their own account of the strategy, year by year |
+| Long interviews: podcasts, business press, university talks | Motives, earlier career, how they think |
+| Filings and press on previous employers | What happened to those businesses during their time there |
+| Insider dealing notices (Form 4, PDMR notifications) | What they do with their own shares |
+
+A company biography lists the jobs and omits how they ended. Check at least one independent source for each major earlier role.
+
+## What investors say
+
+| Source | What it gives |
+|---|---|
+| Quarterly and annual fund letters | A holder's reasons for buying, keeping or selling |
+| 13D filings and activist letters | Demands, and the argument behind them |
+| Published short-seller reports | The case against. The author profits if the price falls, so say so |
+| Interviews and conference talks by fund managers | Reasons in their own words |
+| Questions on results calls | What professional investors are worried about |
+
+Search for the company name with "investor letter", "why we sold", "why we own", "short report" and "activist". Record who said it, when, and whether they held the stock at the time. Check the quote in the original document where you can open it. Anonymous forum posts are not investors' views.
+
 ## Material events
 
 8-K in the US; RNS or equivalent regulatory news service elsewhere. Sweep from the annual report date forward.
@@ -58,10 +85,10 @@ G2, Capterra and Gartner Peer Insights for software and enterprise; app store ra
 
 The full-text search UI is at `https://www.sec.gov/edgar/search/`. Company filing indexes are at `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=<ticker>&type=10-K`.
 
-**SEC servers return HTTP 403 to requests without a declared User-Agent.** Browser-style fetch tooling will fail. Use a request that identifies you:
+**SEC servers return HTTP 403 to requests without a declared User-Agent.** Browser-style fetch tooling will fail. Send a generic client name, and never the user's real name or email unless they ask for it:
 
 ```bash
-curl -s -A "Your Name your@email" "https://www.sec.gov/Archives/edgar/data/<CIK>/<accession>/<file>.htm"
+curl -s -A "research-client research@example.com" "https://www.sec.gov/Archives/edgar/data/<CIK>/<accession>/<file>.htm"
 ```
 
 Filing documents are large HTML; strip tags before reading, and search within the text rather than reading linearly.

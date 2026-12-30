@@ -1,145 +1,75 @@
 # Report Template
 
-Fill only the lines you can source. **Delete any line you cannot source** — do not leave it blank and do not estimate. Every deleted line becomes an entry in *What I could not establish*.
-
-No verdicts anywhere: no moat rating, no bull or bear case, no price target, no analyst consensus, no recommendation.
+Write each section as paragraphs that answer its questions. The questions are for you; do not print them. Leave out any question you cannot source, and record it in the last section if it matters.
 
 ```markdown
-# [Company] — Research Report
-**Pulled:** [YYYY-MM-DD] · **Primary sources:** [annual report FY####, interim report, results calls, ownership filings]
-*Point-in-time. Figures are as filed on the pull date.*
+# [Company]
+*Researched [YYYY-MM-DD]. Facts and other people's opinions, with sources. No recommendation.*
 
-## TL;DR
-Ten lines of fact, no conclusions. What the company does, how it makes money, scale,
-who owns it, the two or three numbers that matter, and the risks the company itself names.
+## In short
+Five or six sentences, about 120 words. What the company does, who runs it, what they are
+trying to do, what is going well, what is not, and the question its investors disagree about.
 
-## Key findings
-The five to seven findings that most change how the business reads, most consequential first.
-Write this section last, and draw on the whole report. Each entry has three parts:
-- **[The finding in one plain sentence, with its number]**
-- What it sits against: the second fact that gives it meaning — a prior year, a peer, a
-  management statement, an assumption in the accounts
-- Source for both facts
+## The business
+What it sells, who pays, and why they choose it over the alternative. How a sale turns
+into profit. Where growth comes from now. About 250 words.
 
-## What the company does
-- **Legal name / listing:** [Name, exchange:ticker]
-- **Headquarters:** []
-- **Founded:** []
-- **Employees:** [count, as disclosed]
-- **Sector:** []
+## The founder
+*When a founder still works there, sits on the board, or holds a large stake:*
+Who they are, what they did before, and why they started this company. What they do there
+today, how much they own, and how much of the vote they control. What they have done with
+their shares recently. What they say they want the company to become, in their own words.
 
-[Two or three sentences describing the actual business in plain terms.]
+*When every founder has left:*
+Two or three sentences: who they were, why they started it, when and why they left.
 
-## Products and services
-| Line | What it is | Scale |
-|---|---|---|
+## The chief executive
+The career as a story: each main job, what they ran, and what happened to that business
+while they were there. How they came to this job. What has changed since they took over,
+including what went wrong. How they are paid, and how much of their own money is in the
+stock. If the founder is the chief executive, merge this into the section above and title
+it "The founder and chief executive".
+End with one or two sentences on the other people who matter: the finance chief, a likely
+successor, or an important recent departure.
 
-## Customers
-Who buys, and in what concentration. Quote the concentration disclosure verbatim
-where one exists — it is usually a single sentence in the footnotes.
+## The strategy
+What they are trying to do and why they think it will work, in plain words with one direct
+quote. The two to four main bets. For each bet: what they have put into it and what has
+happened so far. What they tried before and gave up. Where the words and the spending
+disagree. The longest section, about 450 words.
 
-## Geography
-Revenue by region as disclosed. Note where the company's reporting regions
-are broader than the geography actually driving the numbers.
+## The investors and what they say
+Who owns it by choice: funds, activists, insiders, other companies. Index funds get half
+a sentence. Who has been buying and who has been selling.
+**Those in favour:** one to three named investors, what they argue, in a short quote or
+close paraphrase, with the date.
+**Those against:** the same, from sellers, short sellers or public critics.
+**What they disagree about:** the one or two questions that separate the two sides, and
+the facts available so far on each.
+Prefer people with money in the company. Label an analyst who only publishes research as an
+analyst, and leave out price targets. If nobody has published a case against, say so in one
+sentence, then give the strongest contrary facts from the filings, labelled as facts.
 
-## Financial record
-Last five full fiscal years, consecutive, plus the current year to date beside the same
-period a year earlier. State the unit once.
+## The competitors
+Who else the customer could choose, and how this company differs. One table, three or four
+competitors, up to four columns chosen because they show the difference. Then a paragraph
+on what the table shows.
 
-| | FY | FY | FY | FY | FY | YTD | Prior YTD |
-|---|---|---|---|---|---|---|---|
-| Revenue | | | | | | | |
-| Gross margin | | | | | | | |
-| Operating income | | | | | | | |
-| Operating margin | | | | | | | |
-| Net income | | | | | | | |
-| Diluted EPS | | | | | | | |
-| Operating cash flow | | | | | | | |
-| Capital expenditure | | | | | | | |
-| Free cash flow | | | | | | | |
-| Total debt | | | | | | | |
-| Cash | | | | | | | |
-| Diluted shares | | | | | | | |
-| Return on invested capital | | | | | | | |
+## The numbers
+One table: the last five years of sales, operating margin, net income, free cash flow and
+net cash or debt (cash and short-term investments, less borrowings). Then a paragraph on what happened over those years and which
+year misleads, and why. If the company changed its business, start the table at the change and
+add the current year to date.
 
-Return on invested capital: operating income after tax, divided by debt plus equity minus cash.
-State the tax rate used. Leave it out of the YTD columns.
+## What could go wrong
+Three to five risks, most important first, two or three sentences each. Include what the
+footnotes reveal that management does not talk about.
 
-Below the table, name each year that a one-off item, acquisition or accounting change makes
-incomparable, and give the amount. For a bank or insurer, replace the rows that do not apply
-with the regulator's equivalents.
-
-## History
-Founding, and the events that made the company what it is now — not a full chronology.
-Separations, transformative acquisitions, near-death moments, regime changes.
-
-## Ownership
-- **Institutional total:** [%]
-- **Largest holders:** [name, %, as-of date, filing type]
-- **Insider / founder / family / state holdings:** []
-- **Dual-class or control structure:** []
-
-## Management and governance
-| Name | Role | In role since | Before that | Shares held |
-|---|---|---|---|---|
-
-Cover the chief executive, chief financial officer, chair and heads of the main segments.
-- **Turnover:** senior departures in the last three years, with the stated reason
-- **Pay:** what bonuses and stock awards are measured on, and what the last awards paid out
-- **Board:** size, number independent, longest tenures, related-party transactions
-- **Record:** guidance or targets given one to three years ago, beside what happened
-
-## Recent developments
-Material events since the last annual report, and the significant ones from the
-year before it. Acquisitions, divestitures, leadership changes, litigation turns,
-regulatory decisions. Date each one.
-
-## Business model and competitive position
-**How revenue is actually earned**, per line: mechanism, margin profile where disclosed,
-what it depends on.
-
-**Industry.** What drives demand, how the product reaches the buyer, and who holds the
-bargaining power, each from a filing or a named industry source. Give a market size only
-with its publisher, year and definition.
-
-**Peers.** Three to five competitors, taken from the company's own list first. Put the
-company in the first row. Take every figure from each peer's latest annual filing.
-
-| Company | Fiscal year end | Revenue | Growth | Gross margin | Operating margin | Inventory days |
-|---|---|---|---|---|---|---|
-
-Replace the last column with the measure that matters in this industry. Below the table, say
-what makes any peer a poor comparison.
-
-**Evidence bearing on durability.** Facts only, no rating: switching costs visible
-in disclosures, pricing power visible in margins, patent or exclusivity expiries with
-dates, regulatory barriers, scale economics, what management claims and what the
-employee and customer evidence says about it.
-
-## Strategy
-What management says it is doing, sourced to the call or the annual report, and where
-the capital actually went — R&D, capex, acquisitions, buybacks, dividends. Note where
-the two disagree.
-
-## Risks
-The company's own disclosed risks first, prioritised by what the disclosure movement
-suggests matters — a reserve that moved, language that changed year over year, a new
-risk factor. Then observable risks the filings do not frame as risks.
-
-Each entry: what it is, the disclosure it comes from, and any figure the company puts on it.
-
-## What employees say
-Glassdoor rating, review count, as-of date. Recurring themes in both directions.
-Note whether the trend is moving.
-
-## What customers say
-Review sources, ratings, recurring themes. Say plainly if the company has no
-reviewable consumer surface.
+## Employees and customers
+One short paragraph each: what they praise, what they complain about, and how reliable the
+source is.
 
 ## What I could not establish
-**Not disclosed** — the company does not publish it.
-- [Question] — [the document that would carry it, and what it says instead]
-
-**Not reachable** — it exists, but access failed.
-- [Question or source] — [what was tried, how it failed]
+Up to six points that would matter to an investor. For each: whether the company does not
+disclose it, or access failed.
 ```
